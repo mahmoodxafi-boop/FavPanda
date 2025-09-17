@@ -1,0 +1,188 @@
+Date and Time: 18:41 PM, 15/09/2025
+Order ID: ORD1757940074190
+========================================
+Customer: Maisha
+Address: Bashundhara
+Phone: 01756324891
+Restaurant: Hyderabad House
+Items:
+ - Dum Biryani (tk522.0 - Was tk580.0 - 10% OFF!)
+Subtotal: tk522
+Delivery: tk60
+Total: tk582
+========================================
+
+Date and Time: 01:37 AM, 16/09/2025
+Order ID: ORD1757965056996
+========================================
+Customer: Maisha
+Address: Dhaka
+Phone: 017122364859
+Restaurant: Tony's Pizza
+Items:
+ - Meat Lovers (tk648.0 - Was tk720.0 - 10% OFF!)
+Subtotal: tk648
+Delivery: tk60
+Total: tk708
+========================================
+
+Date and Time: 10:07 AM, 16/09/2025
+Order ID: ORD1757995626772
+========================================
+Customer: Maisha 
+Address: Dhaka
+Phone: 017456842026
+Restaurant: Tony's Pizza
+Items:
+ - Meat Lovers (tk648.0 - Was tk720.0 - 10% OFF!)
+Subtotal: tk648
+Delivery: tk60
+Total: tk708
+========================================
+
+Date and Time: 12:53 PM, 16/09/2025
+Order ID: ORD1758005598871
+========================================
+Customer: safi
+Address: Dhaka
+Phone: 0172645463152
+Restaurant: Tony's Pizza
+Items:
+ - Veggie Pizza (tk480.0)
+Subtotal: tk480
+Delivery: tk60
+Total: tk540
+========================================
+
+Date and Time: 13:11 PM, 16/09/2025
+Order ID: ORD1758006575590
+========================================
+Customer: Safi
+Address: Dhaka
+Phone: 01845697216
+Restaurant: Hyderabad House
+Items:
+ - Egg Biryani (tk420.0)
+ - Dum Biryani (tk522.0 - Was tk580.0 - 10% OFF!)
+ - Miso Ramen (tk468.0 - Was tk520.0 - 10% OFF!)
+Subtotal: tk1410
+Delivery: tk60
+Total: tk1470
+========================================
+
+Date and Time: 13:24 PM, 16/09/2025
+Order ID: ORD1758007449788
+========================================
+Customer: Maisha
+Address: Dhaka
+Phone: 01745698321
+Restaurant: Hyderabad House
+Items:
+ - Hyderabadi Special (tk648.0 - Was tk720.0 - 10% OFF!)
+Subtotal: tk648
+Delivery: tk60
+Total: tk708
+========================================
+
+Date and Time: 15:47 PM, 16/09/2025
+Order ID: ORD1758016050998
+========================================
+Customer: Lam
+Address: Dhaka
+Phone: 0126546255
+Restaurant: Burger King
+Items:
+ - Royal Burger (tk450.0)
+Subtotal: tk450
+Delivery: tk60
+Total: tk510
+========================================
+
+Date and Time: 15:50 PM, 16/09/2025
+Order ID: ORD1758016249907
+========================================
+Customer: Maisha
+Address: Sardah
+Phone: 0153246857
+Restaurant: Sultan's Dine
+Items:
+ - Mutton Biryani (tk585.0 - Was tk650.0 - 10% OFF!)
+Subtotal: tk585
+Delivery: tk60
+Total: tk645
+========================================
+
+Date and Time: 16:18 PM, 16/09/2025
+Order ID: ORD1758017914803
+========================================
+Customer: Maisha 
+Address: Rajshahi
+Phone: 0165243978752
+Restaurant: Kacchi Vai
+Items:
+ - Express Special (tk495.0 - Was tk550.0 - 10% OFF!)
+ - Prawn Biryani (tk612.0 - Was tk680.0 - 10% OFF!)
+ - Paneer Biryani (tk450.0)
+Subtotal: tk1557
+Delivery: tk60
+Total: tk1617
+========================================
+
+Date and Time: 19:36 PM, 16/09/2025
+Order ID: ORD1758029809564
+========================================
+Customer: Maisha
+Address: Dhaka
+Phone: 22542
+Restaurant: Chillox
+Items:
+ - Classic Burger (tk300.0)
+Subtotal: tk300
+Delivery: tk60
+Total: tk360
+========================================
+
+Date and Time: 01:21 AM, 17/09/2025
+Order ID: ORD1758050474691
+========================================
+Customer: safi
+Address: adabor
+Phone: 0128324887
+Restaurant: Burger King
+Items:
+ - Royal Burger (tk450.0)
+Subtotal: tk450
+Delivery: tk60
+Total: tk510
+========================================
+
+Date and Time: 02:11 AM, 17/09/2025
+Order ID: ORD1758053488538
+========================================
+Customer: sad
+Address: fsa
+Phone: afsaf
+Restaurant: Chillox
+Items:
+ - Classic Burger (tk300.0)
+Subtotal: tk300
+Delivery: tk60
+Total: tk360
+========================================
+
+Date and Time: 04:25 AM, 17/09/2025
+Order ID: ORD1758061461720
+========================================
+Customer: safi
+Address: adabor
+Phone: 01621892027
+Restaurant: Chillox
+Items:
+ - Classic Burger (tk300.0)
+ - Cheese Burger (tk380.0)
+ - Double Burger (tk468.0 - Was tk520.0 - 10% OFF!)
+Subtotal: tk1148
+Delivery: tk60
+Total: tk1208
+========================================
+
